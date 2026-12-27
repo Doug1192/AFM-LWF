@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | AFM – Living Word Fellowship</title>
+<meta name="claude:search" content="Draft church website for Apostolic Faith Mission – Living Word Fellowship in Creve Coeur, Missouri. Visitors find service times, Zoom details, the welcome from the Pastor and First Lady, a Sunday School page and a dated photo gallery. Royal blue and gold design with a rotating photo banner.">
+<meta name="description" content="Photos and videos from Sunday services, Sunday School and special events at AFM – Living Word Fellowship, organised by date.">
+<meta name="theme-color" content="#0a2550">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AFM – Living Word Fellowship">
+<meta property="og:title" content="Gallery | AFM – Living Word Fellowship">
+<meta property="og:description" content="Photos and videos from Sunday services, Sunday School and special events at AFM – Living Word Fellowship, organised by date.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="AFM – Living Word Fellowship, home">
+      <span class="brand-mark"><img src="images/logo-512.png" alt="" width="50" height="50"><svg class="fallback" viewBox="0 0 50 50" aria-hidden="true"><text x="25" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#0a2550">AFM</text></svg></span>
+      <span class="brand-text"><strong>Living Word Fellowship</strong><span>Apostolic Faith Mission · Missouri</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="sunday-school.html">Sunday School</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a class="nav-cta" href="visit.html">Plan a Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <img class="page-hero-bg" src="images/gallery/sunday-service/worship-in-song.jpg" alt="" fetchpriority="high">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--gold-500)">Gallery</span>
+    <h1>Services &amp; moments</h1>
+    <p class="lead">Sunday service videos and photos, organised by date. Newest first.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:48px">
+  <div class="container">
+    <div class="gallery-tools" role="search" aria-label="Filter gallery">
+      <div class="chips" id="chip-row" aria-label="Category"></div>
+      <div class="tool-fields">
+        <label class="visually-hidden" for="type-select">Media type</label>
+        <select class="field" id="type-select"><option value="all">Photos &amp; videos</option><option value="photos">Photos only</option><option value="videos">Videos only</option></select>
+        <label class="visually-hidden" for="year-select">Year</label>
+        <select class="field" id="year-select"></select>
+        <label class="visually-hidden" for="search">Search</label>
+        <input class="field" id="search" type="search" placeholder="Search by title or date…">
+      </div>
+    </div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <div id="gallery-root"><noscript><p class="empty-state">Please enable JavaScript to view the gallery.</p></noscript></div>
+  </div>
+</section>
+
+<dialog class="album-dialog" id="album-dialog" aria-labelledby="album-title">
+  <header>
+    <div><span class="eyebrow" id="album-cat" style="margin:0"></span><h2 id="album-title"></h2><time id="album-date"></time></div>
+    <button class="icon-btn" id="album-close" type="button" aria-label="Close album"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="dialog-body" id="album-body"></div>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark"><img src="images/logo-512.png" alt="" width="50" height="50"><svg class="fallback" viewBox="0 0 50 50" aria-hidden="true"><text x="25" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#0a2550">AFM</text></svg></span><span class="brand-text"><strong>Living Word Fellowship</strong><span>Apostolic Faith Mission</span></span></a>
+        <p>A Spirit-filled church family in Missouri, led by <span data-site="pastor">Pastor Richard Matarise</span> and <span data-site="firstLady">First Lady Eugene Matarise</span>.</p>
+        <div class="footer-social" data-site-social-icons></div>
+      </div>
+      <div>
+        <h4>Gather</h4>
+        <ul>
+          <li>Sunday Service<br><span data-site="mainService"></span></li>
+          <li>Zoom<br><span data-site="zoomSummary"></span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Find us</h4>
+        <ul>
+          <li data-site="address"></li>
+          <li><span data-site="phoneLabel">Phone</span><br><span data-site="phone"></span></li>
+          <li data-site="email"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sunday-school.html">Sunday School</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="visit.html">Visit</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-site="year">2026</span> Apostolic Faith Mission – Living Word Fellowship. All rights reserved.</span>
+      <span>“For the word of God is alive and active.” — Hebrews 4:12</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/gallery-data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
